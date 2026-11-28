@@ -23,7 +23,7 @@
   --color-text: #1a1a1a;
   --color-soft: #777676;                       /* secondary text */
   --color-muted: #666666;                      /* dates, labels */
-  --color-accent: #168a16;                     /* links and highlights */
+  --color-accent: #0b730b;                     /* links and highlights */
   --color-rule: #dcdcdc;                       /* thin divider lines */
 
   /* Layout and motion */
@@ -316,3 +316,30 @@ h1 em { color: var(--color-accent); }
   .hero { grid-template-columns: 1fr; }
   .phi { width: min(62vw, 260px); margin: 8px auto 28px; }
 }
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1.5px solid var(--color-accent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color var(--hover-speed), color var(--hover-speed),
+              box-shadow var(--hover-speed), transform 0.15s;
+}
+
+.btn:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+  box-shadow: 0 6px 16px -8px var(--color-accent);
+  transform: translateY(-1px);
+}
+
+.btn:active { transform: translateY(0); }
+
+.btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
