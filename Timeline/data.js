@@ -11,11 +11,11 @@ var ERAS = [
     philosophers: [
       {
         id: 'Enheduanna', name: 'Enheduanna', years: 'c. 2286 – c. 2251 BCE',
-        about: 'She was the first author to be named in all recorded history: a Mesopotamian poet, princess, and priestess.',
+        about: 'She was the first author to be named in all recorded history: a Mesopotamian poet, princess, and priestess. She is arguably the earliest recorded philosopher in history.',
         works: [
-          { title: 'The Exaltation of Inanna', year: '', note: 'a song-like tribute/hymn to Inana—the goddess of Love, War, and Fertility—in which Enheduana likens the goddess to the forces of the natural world' },
-          { title: 'The Sumerian Temple Hymns', year: '', note: 'A collection of 42 hymns mapping major temples across Sumer, defining their divine presence, cities, and character'},
-          { title: 'Inanna and Ebih', year: '', note: ': A narrative poem depicting the confrontation and subjugation of the proud mountain range Ebih by Inanna' },
+          { title: 'The Exaltation of Inanna', year: '', note: 'a song-like tribute/hymn to Inana—the goddess of Love, War, and Fertility—in which Enheduana likens the goddess to the forces of the natural world.', url:'https://babylonian-collection.yale.edu/sites/default/files/files/Hallo_Van%20Dijk%20(1968)%20-%20Exaltation%20of%20Inanna_YNER%203.pdf' },
+          { title: 'The Sumerian Temple Hymns', year: '', note: 'A collection of 42 hymns mapping major temples across Sumer, defining their divine presence, cities, and character.', url: 'https://enheduana.org/the-temple-hymns/'},
+          { title: 'Inanna and Ebih', year: '', note: ': A narrative poem depicting the confrontation and subjugation of the proud mountain range Ebih by Inanna.', url:'https://etcsl.orinst.ox.ac.uk/section1/tr132.htm' },
       
         ]
       },

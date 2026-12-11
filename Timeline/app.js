@@ -104,11 +104,25 @@
     var list = el('ul', 'works');
     person.works.forEach(function (work) {
       var item = el('li');
-      item.appendChild(el('span', 'wyear', work.year || '–'));
+
+      // left side: the year, and a button that opens the work on another site (web addresses only)
+      var side = el('span', 'wside');
+      if (work.year) side.appendChild(el('span', 'wyear', work.year));
+      if (work.url && /^https?:\/\//i.test(work.url)) {
+        var link = el('a', 'wlink', work.linkLabel || 'Read');
+        link.href = work.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.setAttribute('aria-label', (work.linkLabel || 'Read') + ' ' + work.title + ' (opens in a new tab)');
+        side.appendChild(link);
+      }
+      item.appendChild(side);
+
       var body = el('span', 'wbody');
       body.appendChild(el('span', 'wtitle', work.title));
       if (work.note) body.appendChild(el('span', 'wnote', work.note));
       item.appendChild(body);
+
       list.appendChild(item);
     });
     right.appendChild(list);
