@@ -446,3 +446,48 @@ nav a.nav-active {
   .work { grid-template-columns: 1fr; }
   .work-meta { display: flex; gap: 10px; padding-top: 0; margin-bottom: 4px; }
 }
+/* The photo and the dog share one column, so the dog never moves */
+.rail {
+  grid-column: 3;
+  grid-row: 1;
+  align-self: start;
+  margin-top: 8px;
+}
+
+.rail .side-image {
+  display: block;
+  visibility: hidden;          /* the space is held open before the photo appears */
+  opacity: 0;
+  aspect-ratio: 2 / 3;         /* the shape of the photo slot (yours is about 240 x 360) */
+  margin: 0;
+}
+
+.rail .side-image.show {
+  visibility: visible;
+  opacity: 1;
+  animation: unfold 0.8s ease;
+}
+
+.rail .side-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rail .dog {
+  margin-top: 14px;
+  max-width: none;
+}
+
+/* Medium screens: the column moves under the main text, and the photo only takes space once it appears */
+@media (max-width: 1100px) {
+  .rail { grid-column: 2; grid-row: 2; max-width: 240px; margin-top: 24px; }
+  .rail .side-image { display: none; }
+  .rail .side-image.show { display: block; }
+}
+
+/* Phones */
+@media (max-width: 800px) {
+  .rail { grid-column: 1; grid-row: 3; }
+}
