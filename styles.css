@@ -491,3 +491,9 @@ nav a.nav-active {
 @media (max-width: 800px) {
   .rail { grid-column: 1; grid-row: 3; }
 }
+a,
+.step.active,
+.pin.active .pname {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
